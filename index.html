@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All HTML Tags in One Page</title>
+  <base href="https://example.com/">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 10px; }
+    section { border: 1px solid #ccc; margin: 10px 0; padding: 10px; }
+    h2 { color: darkblue; }
+    table, th, td { border: 1px solid black; border-collapse: collapse; padding: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌐 All HTML Tags Demonstration Page</h1>
+  <nav>
+    <a href="#">Home</a> | <a href="#">About</a> | <a href="#">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Headings & Text -->
+  <section>
+    <h2>Headings & Text Formatting</h2>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <h4>Heading 4</h4>
+        <h5>Heading 5</h5>
+        <h6>Heading 6</h6>
+    <p>This is a <b>bold</b>, <i>italic</i>, <u>underline</u>, <mark>highlight</mark>,
+       <small>small</small>, <sub>subscript</sub>, <sup>superscript</sup> text.</p>
+    <blockquote>Blockquote example</blockquote>
+    <q>Short quotation</q>
+    <abbr title="Hyper Text Markup Language">HTML</abbr>
+    <cite>Cited Work</cite>
+    <dfn>Definition</dfn>
+    <kbd>Ctrl + S</kbd>
+    <samp>Output Example</samp>
+    <var>x</var> = 10
+    <pre>
+      This   text keeps
+      spaces and line breaks
+    </pre>
+    <code>console.log("Hello");</code>
+    <address>123, Dhaka, Bangladesh</address>
+  </section>
+
+  <!-- Lists -->
+  <section>
+    <h2>Lists</h2>
+    <ul><li>Unordered Item</li><li>Another</li></ul>
+    <ol type="I"><li>Ordered Item</li><li>Another</li></ol>
+    <dl>
+      <dt>HTML</dt><dd>Hyper Text Markup Language</dd>
+    </dl>
+  </section>
+
+  <!-- Media -->
+  <section>
+    <h2>Media Tags</h2>
+    <img src="https://via.placeholder.com/150" alt="Sample Image"><br>
+    <audio controls><source src="sample.mp3" type="audio/mpeg"></audio><br>
+    <video controls width="200"><source src="sample.mp4" type="video/mp4"></video><br>
+    <iframe src="https://www.wikipedia.org" width="300" height="150"></iframe><br>
+    <object data="https://www.w3.org" width="200" height="100"></object><br>
+    <embed src="sample.mp3" type="audio/mpeg">
+  </section>
+
+  <!-- Tables -->
+  <section>
+    <h2>Tables</h2>
+    <table>
+      <caption>Sample Table</caption>
+      <thead><tr><th>Name</th><th>Age</th></tr></thead>
+      <tbody><tr><td>Sanjida</td><td>23</td></tr></tbody>
+      <tfoot><tr><td colspan="2">Footer Info</td></tr></tfoot>
+    </table>
+  </section>
+
+  <!-- Forms -->
+  <section>
+    <h2>Forms & Inputs</h2>
+    <form>
+      <input type="text" placeholder="Name"><br>
+      <input type="password" placeholder="Password"><br>
+      <input type="email" placeholder="Email"><br>
+      <input type="number" value="5"><br>
+      <input type="date"><br>
+      <input type="color"><br>
+      <input type="file"><br>
+      <input type="checkbox"> I Agree <br>
+      <input type="radio" name="g"> Male
+      <input type="radio" name="g"> Female<br>
+      <select><option>Option 1</option><option>Option 2</option></select><br>
+      <textarea rows="3" cols="20">Write here...</textarea><br>
+      <button type="submit">Submit</button>
+    </form>
+
+    <form oninput="res.value=parseInt(a.value)+parseInt(b.value)">
+      <input type="number" id="a" value="5"> +
+      <input type="number" id="b" value="10"> =
+      <output name="res"></output>
+    </form>
+  </section>
+
+  <!-- Semantic -->
+  <section>
+    <h2>Semantic Tags</h2>
+    <article>
+      <h3>Article Example</h3>
+      <p>Content inside article</p>
+    </article>
+    <aside>Sidebar info inside aside</aside>
+    <section><p>This is a section inside section.</p></section>
+  </section>
+
+  <!-- Special -->
+  <section>
+    <h2>Special Tags</h2>
+    <figure>
+      <img src="https://via.placeholder.com/80">
+      <figcaption>Figure Caption</figcaption>
+    </figure>
+  
+  </section>
+
+  
+
+  <!-- Deprecated -->
+  <section>
+    <h2>Deprecated Tags</h2>
+    <marquee>Scrolling text</marquee>
+    <center>Centered Text</center>
+    <font color="red" size="4">Old Font Tag</font>
+  </section>
+</main>
+
+
+<footer>
+  <p>&copy; 2025 My Website</p>
+</footer>
+
+</body>
+</html>
